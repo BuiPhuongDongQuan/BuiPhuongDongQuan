@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Quan
 
-<!--
-**BuiPhuongDongQuan/BuiPhuongDongQuan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Technology student at RMIT University Vietnam who enjoys turning messy, real-world problems into practical tools.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **RentXe**, a vehicle rental app: scrum master and developer. I built company sign-up, user profiles and admin pages with Java, Spring Boot and React.
+- **Thiên Quân Plastic**, a Vietnamese and English website for a packaging manufacturer, built with Next.js, TypeScript and Supabase.
+
+The code for both is private, but I'm happy to talk through how they work.
+
+## Tools
+
+Java, Spring Boot, Python, FastAPI, JavaScript, TypeScript, React, Next.js, PostgreSQL, GitHub Actions
+
+## Contact
+
+I'm looking for an internship or junior software developer role in Ho Chi Minh City or remote.
+
+dongquan.work@gmail.com | [LinkedIn](https://www.linkedin.com/in/bui-phuong-dong-quan/)
