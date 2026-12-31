@@ -16,11 +16,10 @@ I'm an Information Technology student at RMIT University Vietnam who enjoys turn
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| 🤖 **AI Cost Advisor** (industry capstone) | Agentic AI decision-support system for a manufacturing partner, built in a team of five. I built the module that alerts users when production volume deviates from forecast, from the backend to the web pages and unit tests. | Python, pandas, FastAPI, PostgreSQL, JavaScript |
 | 🛵 **RentXe** | Vehicle rental app. I'm scrum master and developer, and built company sign-up, user profiles and admin pages. | Java, Spring Boot, React |
 | 🏭 **Thiên Quân Plastic** | Vietnamese and English website for a packaging manufacturer. | Next.js, TypeScript, Supabase |
 
-The code for these is private, but I'm happy to talk through how they work.
+The code for both is private, but I'm happy to talk through how they work.
 
 ## 🛠️ Tools
 
