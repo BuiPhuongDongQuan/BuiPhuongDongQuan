@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Bui Phuong Dong Quan, software developer">
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat">
+<stop offset="0" stop-color="#ffb454"/><stop offset=".4" stop-color="#ffe9b8"/><stop offset=".5" stop-color="#ffffff"/><stop offset=".6" stop-color="#ffe9b8"/><stop offset="1" stop-color="#ffb454"/>
+<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="4s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;text-anchor:middle}
+.s{fill:#ffd98a;animation:tw 3s ease-in-out infinite}
+.r{fill:#c9d6e8;font-size:27px;opacity:0;animation:ro 12s linear infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
+@keyframes ro{0%{opacity:0}3%,22%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.s,.r{animation:none}.r:last-of-type{opacity:1}}
+</style>
+<rect width="1000" height="260" rx="18" fill="#0f1c2e"/>
+<rect x="3" y="3" width="994" height="254" rx="16" fill="none" stroke="url(#g)" stroke-width="4"/>
+<g transform="translate(70 60) scale(1.5)"><path class="s" style="animation-delay:-1s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(150 205) scale(0.9)"><path class="s" style="animation-delay:-0.5s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(235 38) scale(0.8)"><path class="s" style="animation-delay:-2s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(330 222) scale(1.2)"><path class="s" style="animation-delay:-0.2s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(455 34) scale(1)"><path class="s" style="animation-delay:-1.6s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(560 226) scale(0.8)"><path class="s" style="animation-delay:-1.1s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(668 46) scale(1.5)"><path class="s" style="animation-delay:-0.2s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(770 214) scale(1.1)"><path class="s" style="animation-delay:-1.5s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(850 52) scale(0.9)"><path class="s" style="animation-delay:-0.1s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(935 190) scale(1.5)"><path class="s" style="animation-delay:-1.3s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(945 82) scale(0.8)"><path class="s" style="animation-delay:-0.2s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<g transform="translate(48 150) scale(0.8)"><path class="s" style="animation-delay:-0.3s" d="M0-9Q1.4-1.4 9 0Q1.4 1.4 0 9Q-1.4 1.4-9 0Q-1.4-1.4 0-9Z"/></g>
+<text x="500" y="118" font-size="62" font-weight="800" fill="url(#g)">Bui Phuong Dong Quan</text>
+<text class="r" style="animation-delay:0s" x="500" y="186">Java + Spring Boot + React</text>
+<text class="r" style="animation-delay:3s" x="500" y="186">Python + FastAPI + PostgreSQL</text>
+<text class="r" style="animation-delay:6s" x="500" y="186">Next.js + TypeScript + Supabase</text>
+<text class="r" style="animation-delay:9s" x="500" y="186">Open to internship and junior roles</text>
+</svg>
